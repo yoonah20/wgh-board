@@ -1,1 +1,0 @@
-import{Tooltip as t}from"./Tooltip-Drezt5_m.js";import{j as e}from"./index-1IQ6DN-O.js";function i({content:o,children:r}){return e.jsx(t,{content:o,placement:"above",focusTrigger:"always",children:r})}export{i as default};
