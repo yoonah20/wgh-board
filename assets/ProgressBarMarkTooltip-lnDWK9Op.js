@@ -1,0 +1,1 @@
+import{Tooltip as t}from"./Tooltip-BlYhVV-w.js";import{j as e}from"./index-oNPwphSS.js";function i({content:o,children:r}){return e.jsx(t,{content:o,placement:"above",focusTrigger:"always",children:r})}export{i as default};
