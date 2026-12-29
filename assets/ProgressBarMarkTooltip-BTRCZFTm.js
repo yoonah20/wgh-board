@@ -1,1 +1,0 @@
-import{Tooltip as t}from"./Tooltip-C0I0O16z.js";import{j as e}from"./index-DraGu-4j.js";function i({content:o,children:r}){return e.jsx(t,{content:o,placement:"above",focusTrigger:"always",children:r})}export{i as default};
